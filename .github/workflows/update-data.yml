@@ -30,7 +30,7 @@ jobs:
 
       - uses: actions/checkout@v7
         with:
-          repository: EslimDaga/riesgo-peru
+          repository: riesgo-peru-data/riesgo-peru
           ref: main
 
       - uses: pnpm/action-setup@v6

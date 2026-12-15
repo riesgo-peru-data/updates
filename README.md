@@ -1,6 +1,6 @@
 # Actualización diaria de Riesgo Perú
 
-Este repositorio solo corre la actualización diaria de los datos del mapa [Riesgo Perú](https://www.eslim.xyz/projects/riesgo-peru). El código del sitio está en [EslimDaga/riesgo-peru](https://github.com/EslimDaga/riesgo-peru).
+Este repositorio solo corre la actualización diaria de los datos del mapa [Riesgo Perú](https://www.eslim.xyz/projects/riesgo-peru). El código del sitio está en [riesgo-peru-data/riesgo-peru](https://github.com/riesgo-peru-data/riesgo-peru).
 
 Todos los días a las 6:00, hora de Lima, el trabajo:
 
