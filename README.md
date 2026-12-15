@@ -1,11 +1,11 @@
-# Actualización diaria de Riesgo Perú
+# Riesgo Perú daily update
 
-Este repositorio solo corre la actualización diaria de los datos del mapa [Riesgo Perú](https://www.eslim.xyz/projects/riesgo-peru). El código del sitio está en [riesgo-peru-data/riesgo-peru](https://github.com/riesgo-peru-data/riesgo-peru).
+This repository only runs the daily data update of the [Riesgo Perú](https://www.eslim.xyz/projects/riesgo-peru) map. The site code lives in [riesgo-peru-data/riesgo-peru](https://github.com/riesgo-peru-data/riesgo-peru).
 
-Todos los días a las 6:00, hora de Lima, el trabajo:
+Every day at 06:00, Lima time, the job:
 
-1. Descarga los datos nuevos de las fuentes oficiales: IGP, INGEMMET, ANA, SENAMHI, CISMID-UNI y CENEPRED.
-2. Arma los mapas solo de lo que cambió.
-3. Los publica en Cloudflare R2, de donde los lee el sitio.
+1. Downloads new data from the official sources: IGP, INGEMMET, ANA, SENAMHI, CISMID-UNI and CENEPRED.
+2. Rebuilds only the maps that changed.
+3. Publishes them to Cloudflare R2, where the site reads them.
 
-Para correrlo a mano, entra a **Actions**, elige **Update data** y pulsa **Run workflow**.
+To run it by hand, open **Actions**, choose **Update data** and click **Run workflow**.
